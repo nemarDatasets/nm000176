@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BigP3BCI Study K — 9x8 adaptive/checkerboard, 2 sessions (5 healthy subjects)",
-  "description": "This dataset is Study K of the bigP3BCI collection, a large open P300-based brain-computer interface resource. It contains 16-channel EEG recordings from 5 healthy participants across 2 sessions, using a 9x8 character speller grid with adaptive and checkerboard stimulus paradigms. Target and non-target events are annotated with HED tags, and the data are provided in BIDS format for P300 detection and speller research.",
-  "methods_description": "EEG was recorded with a g.USBamp amplifier (g.tec) at 256 Hz from 16 channels placed according to the standard 10-20 montage. Participants used a P300 speller with online feedback in a laboratory setting. Target and non-target stimulus events were epoched over a 0-1.0 s interval, and the protocol used calibration followed by testing.",
+  "description": "This dataset contains P300-based brain-computer interface (speller) EEG recordings from 5 healthy participants across two sessions, a subset (Study K) of the larger bigP3BCI collection. Participants used a 9x8 character grid with adaptive and checkerboard stimulus paradigms, with target and non-target flash events annotated using HED. Data were recorded with 16 EEG channels at 256 Hz and converted to BIDS format using MOABB.",
+  "methods_description": "EEG was recorded with a g.USBamp (g.tec) amplifier from 16 channels placed according to the standard 10-20 montage at a 256 Hz sampling rate. Participants performed a visual P300 speller task with online feedback in a laboratory, using a calibration-then-test design. Recordings were converted to BIDS in lossless float32 BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -34,10 +34,10 @@
       "term": "speller"
     },
     {
-      "term": "event-related potentials"
+      "term": "visual perception"
     },
     {
-      "term": "visual perception"
+      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -73,19 +73,21 @@
     "eeg"
   ],
   "sizes": [
-    "788 MB (260 files)"
+    "990 MB (516 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".html",
     ".json",
     ".jsonl",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "5367bd485ca5abb51e95f39e299529393b0933d808da39f908c43bd2db650913"
+  "source_hash": "99f9a77df911404c08558fa3ed81485a86daf6e066f7df795e2a58f3086bf262"
 }
